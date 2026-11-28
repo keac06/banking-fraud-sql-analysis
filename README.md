@@ -113,7 +113,6 @@ The project demonstrates practical applications of:
 
 **SQL concepts:** GROUP BY, COUNT, SUM, AVG, temporal aggregation.
 
-[View SQL query](sql/01_daily_transaction_analysis.sql)
 
 ### Mission 02 — Unusual Transaction Amount Detection
 
@@ -124,8 +123,6 @@ The analysis identifies transactions whose amount exceeds three times the averag
 This approach provides a rule-based indicator of potentially unusual financial activity.
 
 **SQL concepts:** Window Functions, PARTITION BY, AVG OVER, QUALIFY.
-
-[View SQL query](sql/02_unusual_transaction_amounts.sql)
 
 ### Mission 03 — High-Frequency Transaction Monitoring
 
@@ -141,7 +138,6 @@ The analysis targets accounts performing at least five transactions during the s
 
 **SQL concepts:** GROUP BY, HAVING, COUNT, SUM, ORDER BY.
 
-[View SQL query](sql/03_high_frequency_accounts.sql)
 
 ### Mission 04 — Fraud Analysis by Transaction Type
 
@@ -157,7 +153,7 @@ The analysis also accounts for transaction categories with no recorded fraud.
 
 **SQL concepts:** CTEs, FULL JOIN, COALESCE, conditional filtering, financial ratios.
 
-[View SQL query](sql/04_fraud_by_transaction_type.sql)
+
 
 ### Mission 05 — Financial Flow Concentration
 
@@ -175,7 +171,7 @@ This analysis introduces concentration risk assessment and Pareto-style financia
 
 **SQL concepts:** CTEs, nested aggregations, Window Functions, cumulative sums.
 
-[View SQL query](sql/05_concentration_analysis.sql)
+
 
 ### Mission 06 — Financial Behavioral Change Detection
 
@@ -189,7 +185,7 @@ This approach provides a behavioral monitoring indicator for unusual changes in 
 
 **SQL concepts:** LAG, rolling averages, window frames, PARTITION BY, QUALIFY.
 
-[View SQL query](sql/06_daily_amount_spikes.sql)
+
 
 ### Mission 07 — Bank Account Balance Anomaly Detection
 
@@ -211,7 +207,7 @@ The analysis subsequently measures the frequency of these anomalies by transacti
 
 **SQL concepts:** CASE WHEN, conditional logic, CTEs, LEFT JOIN, anomaly classification.
 
-[View SQL query](sql/07_balance_anomalies.sql)
+
 
 ### Mission 08 — Counterparty and Beneficiary Analysis
 
@@ -223,7 +219,7 @@ This indicator can support the identification of accounts distributing funds acr
 
 **SQL concepts:** COUNT DISTINCT, GROUP BY, temporal aggregation, transaction filtering.
 
-[View SQL query](sql/08_distinct_beneficiaries.sql)
+
 
 ### Mission 09 — Fraud Detection Performance Evaluation
 
@@ -253,7 +249,7 @@ A high Accuracy score alone does not necessarily indicate an effective fraud det
 
 **SQL concepts:** COUNTIF, conditional aggregation, CTEs, SAFE_DIVIDE, KPI calculation.
 
-[View SQL query](sql/09_fraud_detection_performance.sql)
+
 
 ### Mission 10 — Account-Level Fraud Exposure Ranking
 
@@ -272,7 +268,7 @@ This analysis supports the prioritization of accounts for retrospective fraud in
 
 **SQL concepts:** CTEs, COUNTIF, SUM IF, SAFE_DIVIDE, DENSE_RANK.
 
-[View SQL query](sql/10_account_risk_ranking.sql)
+
 
 ## 6. Analytical Methodology
 
